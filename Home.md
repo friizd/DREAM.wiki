@@ -1,6 +1,6 @@
 The Project Dream is about my journey in making the video game i have always wanted to make, using my software engineering skills to carefully plan it, develop and HOPEFULLY, leave my boring job and leave a DREAM come true!
 
-Wiki pages:
+# Wiki pages:
 
 ## Sprint phases
 
