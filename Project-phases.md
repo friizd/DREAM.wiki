@@ -4,6 +4,14 @@
 
 **Jira**: https://project-dream.atlassian.net/secure/RapidBoard.jspa?projectKey=DREAM&rapidView=1
 
+## Task Types
+* Documentation
+* Programming
+* Art/Animation
+* Music
+* Sound Design
+
+
 ### Phase 0
 
 Dedicated fully to documenting the project
@@ -13,6 +21,7 @@ Dedicated fully to documenting the project
 * Initial Unity documentation
 
 **EPICS:**
+
 1. Game Concept and Mechanics
 2. Task Definition
 3. Unity Documentation
