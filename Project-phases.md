@@ -12,6 +12,11 @@ Dedicated fully to documenting the project
 * Defining all tasks needed for each phase
 * Initial Unity documentation
 
+**EPICS:**
+1. Game Concept and Mechanics
+2. Task Definition
+3. Unity Documentation
+
 ### Phase 1
 * Playable tech "Demo" of the game, in it's rough state
 * Very basic demonstration of the game's MVP
