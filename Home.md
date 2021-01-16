@@ -2,7 +2,7 @@ The Project Dream is about my journey in making the video game i have always wan
 
 # Wiki pages:
 
-## Sprint phases
+## Project phases
 
 All about the planning for what every sprint is about and an overall explanation of how I will organize and track each one.
 
