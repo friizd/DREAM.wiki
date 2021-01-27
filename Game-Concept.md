@@ -17,6 +17,13 @@
 
 ## Setting
 
+* The real world will be set in modern day life, in a fictional country.
+* The protagonist lives in the city, but will eventually be able to visit the outskirt. The outskirts of the city are filled with forests and smaller villages. The city itself is not a large city by any means, but more like a vibrant village.
+* Every location has it's own mini-games/stores/areas of interest
+* The dream world will explore the protagonist's minds, inner fears. Can eventually have different worlds based on another person's fears/experiences.
+* Therefore anything goes in these worlds. They can go from the worst of nightmares locations, to heavenly gardens.
+
+
 ## Story
 
 ## Combat
