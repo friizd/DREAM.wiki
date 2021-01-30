@@ -26,6 +26,32 @@
 
 ## Story
 
+The game starts in the dream world. The main character has no idea what's going on. During this (tutorial) you fight a few monsters with your default weapon. Suddenly you wake up and notice that weird world was just a dream.
+You meet some of the characters during this "Real worlds" section and learn a bit about the main character, specifically his broken relationship with his dad, despite his dad trying to help. You realize the main character is a young adult, doing a job he hates, lives by himself and has few friends.
+This night you go to sleep and go back to the dream world. You realize, through some scriptures, that you have the ability to go to theses dream worlds where you will face your biggest fears and regrets.
+He finds that, unless he defeats these dungeons in 2 weeks, the host will also die.
+Some of these dungeons will be about his friend's fears and regrets and in these he will fight for his friend.
+
+**Dungeon 1**
+This dungeon is about the main character conquering his fear of people. Specify the fear that comes from the bullying he suffered during his childhood, always having very litte friends.
+During this you meet the MC's one good friends. This friend calls and spends a day with you. Looking at one of his mementos, the next night this memento transforms into a new weapon you can use. You realize that your relationship's mementos give you different weapons. The first weapon you received is about yourself, upgrading as you play the game.
+Will be shorter than most dungeons
+
+**Dungeon 2**
+
+**Dungeon 3**
+
+**Dungeon 4**
+
+**Dungeon 5**
+
+**Dungeon 6**
+
+**Dungeon 7**
+
+
+### Character ideas
+
 ## Combat
 
 ## Movement
