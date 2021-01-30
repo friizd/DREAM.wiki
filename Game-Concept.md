@@ -69,7 +69,7 @@ Will be shorter than most dungeons
 **Dungeon 7**
 
 
-### Character ideas
+### Characters
 
 ## Combat
 
@@ -78,6 +78,26 @@ Will be shorter than most dungeons
 ## Real World
 
 ## Dream World
+
+In the dream world you can do these things:
+* If you havent defeated it yet, you can enter de dungeon. Once a day
+* Enter the randomly generated dungeon. In this you can fight for gold and for different rewards. Is always open. Once a day
+* Visit the shop that sells items in wich you can use special tokens that you get in the randomly generated dungeon
+
+In this world there are save points that you can come back to in the next day.
+
+You are limited on what you can do inside, by you resource, the main ones being HP and Ammo. 
+
+Every different Dream World is protected at the end by a final boss and there are mini bosses all the way throughout to force the player to spend some ammo.
+
+You have to defeat all of the dream world before time runs out (you have X amount of days). You can visit the dream world once at the end of every day.
+
+The dungeon will workd as a group of rooms. You can skip through rooms but the enemies will chase you into the next one.
+
+Every enemy kill will give you money. You can use this money in the real worlds to buy gear and upgrade stats.
+
+Every dungeon can have it's own unique mechanics, like traps, enemies and enviromental hazards
+
 
 ## Game mechanics List
 
