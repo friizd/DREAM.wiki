@@ -15,6 +15,24 @@
  
 ## Art style
 
+* The art style will be **pixel art**
+
+### Menus
+
+Persona 5 style menus, with one main color, and everything else black and white. The main color will depend on what menu you are on
+![](https://gematsu.com/wp-content/uploads/2015/02/Persona-5_PV-Snap_02-05_009.jpg)
+![](https://miro.medium.com/proxy/1*jN7ltms9EluTLC5yl12StQ.png)
+
+### Sprites
+
+Character sprites will, for the most part, will be 24x24, with exception of some enemies/bosses. Gun sprites should be just a little smaller than 24x24 as to make it easy to see what weapon you have during gameplay.
+
+### UI
+The HUD should have some differences depending on what weapon you are wielding(at least the bullet counter should be different). ~
+The UI should be black and white, with some colors spread throughout to easily read important info
+
+
+
 ## Setting
 
 * The real world will be set in modern day life, in a fictional country.
@@ -33,6 +51,7 @@ He finds that, unless he defeats these dungeons in 2 weeks, the host will also d
 Some of these dungeons will be about his friend's fears and regrets and in these he will fight for his friend.
 
 **Dungeon 1**
+
 This dungeon is about the main character conquering his fear of people. Specify the fear that comes from the bullying he suffered during his childhood, always having very litte friends.
 During this you meet the MC's one good friends. This friend calls and spends a day with you. Looking at one of his mementos, the next night this memento transforms into a new weapon you can use. You realize that your relationship's mementos give you different weapons. The first weapon you received is about yourself, upgrading as you play the game.
 Will be shorter than most dungeons
