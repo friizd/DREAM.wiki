@@ -46,15 +46,13 @@ The UI should be black and white, with some colors spread throughout to easily r
 
 The game starts in the dream world. The main character has no idea what's going on. During this (tutorial) you fight a few monsters with your default weapon. Suddenly you wake up and notice that weird world was just a dream.
 You meet some of the characters during this "Real worlds" section and learn a bit about the main character, specifically his broken relationship with his dad, despite his dad trying to help. You realize the main character is a young adult, doing a job he hates, lives by himself and has few friends.
-This night you go to sleep and go back to the dream world. You realize, through some scriptures, that you have the ability to go to theses dream worlds where you will face your biggest fears and regrets.
+This night you go to sleep and go back to the dream world. You realize, through some scriptures, that you have the ability to go to theses dream worlds where you will save your friends/family from these worlds.
 He finds that, unless he defeats these dungeons in 2 weeks, the host will also die.
-Some of these dungeons will be about his friend's fears and regrets and in these he will fight for his friend.
+After the 5th dungeon he figures out who is behind everything and spends the 6th and 7th dungeon chasing that person down.
 
 **Dungeon 1**
 
-This dungeon is about the main character conquering his fear of people. Specify the fear that comes from the bullying he suffered during his childhood, always having very litte friends.
-During this you meet the MC's one good friends. This friend calls and spends a day with you. Looking at one of his mementos, the next night this memento transforms into a new weapon you can use. You realize that your relationship's mementos give you different weapons. The first weapon you received is about yourself, upgrading as you play the game.
-Will be shorter than most dungeons
+This dungeon will be about the MC's best friend.
 
 **Dungeon 2**
 
@@ -70,6 +68,17 @@ Will be shorter than most dungeons
 
 
 ### Characters
+
+**Michael Moors AKA Mike(MC)**
+
+Michael Moors is a young adult, doing a job he hates, lives by himself in a small apartment and has few friends.
+
+![image](https://user-images.githubusercontent.com/72976523/108634403-4b657980-7471-11eb-8d89-bc63969f860a.png)
+
+**Peter Moors(MC's dad)**
+
+**Jim Allen AKA Jimmy(Michaels's BF)**
+
 
 ## Combat
 
